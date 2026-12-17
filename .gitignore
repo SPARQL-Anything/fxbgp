@@ -15,3 +15,7 @@ target/
 /debug.log
 .vscode/settings.json
 .conda/
+
+# Generated inputs / discarded runs
+fanout/*.csv
+/stream-performance-evaluation/results-rq2-ltq-4g/

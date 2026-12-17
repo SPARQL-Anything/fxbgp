@@ -1,0 +1,11 @@
+rows	position	K	results	timeMs	peakLiveMB	maxHeapMB	status
+10000	first	1	110001	1253	6.6	50.0	OK
+10000	last	10000	10001	175092	27.1	50.0	OK
+100000	first	1	1100001	9962	6.5	50.0	OK
+100000	last	-	-	-	-	50	CRASH
+500000	first	1	5500001	44650	6.5	50.0	OK
+500000	last	-	-	-	-	50	CRASH
+1000000	first	1	11000001	89937	6.5	50.0	OK
+1000000	last	-	-	-	-	50	CRASH
+2000000	first	1	22000001	161106	6.5	50.0	OK
+2000000	last	-	-	-	-	50	CRASH

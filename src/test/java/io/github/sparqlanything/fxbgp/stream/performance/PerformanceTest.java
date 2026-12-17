@@ -514,7 +514,7 @@ public class PerformanceTest {
     public void generateData() throws IOException, URISyntaxException, ParserConfigurationException, TransformerException {
         List<List<String>> rowTypes = readRowTypes();
 
-        int[] sizes = new int[]{10_000};
+        int[] sizes = new int[]{100_000};
         prepareCSVInput(rowTypes, sizes);
         prepareJSONInput(rowTypes, sizes);
         prepareXMLInput(rowTypes, sizes);
